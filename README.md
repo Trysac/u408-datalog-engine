@@ -61,7 +61,7 @@ print(engine.query("path('a', X)?"))
 - `StratificationError`: Cycles through negation or aggregation.
 - `ProgramLimitError`: Exceeded size or iteration counts.
 
-## Why not <best-known alternative>
+## Why not an existing alternative?
 
 Unlike Souffle, `datalog-engine` requires no external C++ toolchains or native compilation steps, ensuring 100% portability. Unlike pyDatalog, it enforces stratified negation cycle rejection and sound DRed incremental derivation maintenance without full process restarts.
 
